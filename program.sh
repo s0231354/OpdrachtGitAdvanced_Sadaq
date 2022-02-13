@@ -9,3 +9,10 @@ echo $name;
 
 
 echo "Hello $name. Greetings to you my friend";
+
+echo "Hello $name. Greetings to you my friend.";
+
+
+
+
+
